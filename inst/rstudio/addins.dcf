@@ -1,0 +1,4 @@
+Name: Simple Stats
+Description: Open Simple Stats to analyse data using R.
+Binding: run_simple_stats
+Interactive: true

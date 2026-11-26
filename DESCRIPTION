@@ -1,0 +1,17 @@
+Package: simplestats
+Type: Package
+Title: Graphical Interface for Statistical Analysis
+Version: 0.1.1
+Authors@R: person("Lewis", "Powell", role = c("aut", "cre", "cph"),
+    email = "lewis.powell86@hotmail.co.uk")
+Description: Provides an interactive graphical interface for exploring data,
+    producing descriptive statistics and graphs, and performing selected
+    inferential tests using R. The interface can be launched from the
+    'RStudio' Addins menu and can generate R code for review.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Imports: shiny, ggplot2, readxl, rstudioapi
+NeedsCompilation: no
+Packaged: 2026-11-26 20:49:08 UTC; lewispowell
+Author: Lewis Powell [aut, cre, cph]
+Maintainer: Lewis Powell <lewis.powell86@hotmail.co.uk>
